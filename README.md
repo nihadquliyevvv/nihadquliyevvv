@@ -45,7 +45,7 @@ I'm at the beginning of my journey, learning step by step: Python, then Machine 
 ### Certificates
 
 - Python Essentials 1, Cisco Networking Academy (badge earned)
-- Python Essentials 2, in progress
+- Python Essentials 2, Cisco Networking Academy (badge earned)
 
 ---
 
