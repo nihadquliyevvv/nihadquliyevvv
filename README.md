@@ -22,8 +22,8 @@ I'm at the beginning of my journey, learning step by step: Python, then Machine 
 | Step | Topic | Status |
 |:----:|-------|--------|
 | 1 | Python Essentials 1 | Completed |
-| 2 | Python Essentials 2 | In progress |
-| 3 | Git, GitHub and Linux | Next |
+| 2 | Python Essentials 2 | Completed |
+| 3 | Git, GitHub and Linux | In progress |
 | 4 | Data Structures and Algorithms | Planned |
 | 5 | NumPy, Pandas and SQL | Planned |
 | 6 | Machine Learning | Planned |
