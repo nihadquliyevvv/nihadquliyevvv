@@ -46,6 +46,7 @@ I'm at the beginning of my journey, learning step by step: Python, then Machine 
 
 - Python Essentials 1, Cisco Networking Academy (badge earned)
 - Python Essentials 2, Cisco Networking Academy (badge earned)
+- Foundations of AI and Machine Learning, Curseera (in progress)
 
 ---
 
